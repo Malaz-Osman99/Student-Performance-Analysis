@@ -1,0 +1,162 @@
+How do average GPA and the At Risk percentage change across AbsenceBand? Absenteeism is the strongest factor, with a correlation of -0.92.
+
+What is the GPA gap between students who receive private tutoring and those who do not? Use Tutoring GPA Gap.
+
+How does average GPA vary across SupportLevel and EducationLevel?
+
+Does study time improve GPA? Use StudyBand.
+
+Do extracurricular activities affect GPA? Use ActivityCount.
+
+How many at-risk students do not receive private tutoring? Use At Risk Without Tutoring.
+
+Does academic performance differ across gender, ethnicity, and age groups? Small differences are expected.
+
+REFERENCE VALUES
+
+Average GPA: 1.91\
+Failure Rate: 53.3%
+
+A. ABSENTEEISM
+
+Average GPA and Failure Rate by Absence Category:
+
+00–05 days: 3.10 GPA, 0.4% failure rate.\
+06–10 days: 2.58 GPA, 4.8% failure rate.\
+11–15 days: 2.06 GPA, 41.9% failure rate.\
+16–20 days: 1.55 GPA, 89.7% failure rate.\
+21–29 days: 0.88 GPA, 99.6% failure rate.
+
+Each additional day of absence reduces GPA by approximately 0.10 points.
+
+The failure rate exceeds 50% at 16 days of absence.
+
+The 21–29-day category contains 701 students, representing 29% of all students.
+
+B. PRIVATE TUTORING
+
+Average GPA:\
+With tutoring: 2.11.\
+Without tutoring: 1.82.\
+GPA difference: 0.29 points.
+
+Failure Rates:\
+With tutoring: 47.9%.\
+Without tutoring: 55.6%.
+
+Across all absence categories, the GPA difference ranges from 0.17 to 0.33 points.
+
+Tutoring has a positive but relatively small association with GPA.
+
+Tutoring coverage remains consistent across absence categories, ranging from 28% to 32%. This suggests that schools distribute tutoring relatively equally instead of prioritizing students with greater academic needs.
+
+C. FAMILY SUPPORT AND PARENTAL EDUCATION
+
+Family Support:
+
+From None to Very High:\
+GPA increases from 1.54 to 2.19.\
+Failure rate decreases from 64.2% to 44.1%.\
+GPA difference: 0.65 points.
+
+Parental Education:
+
+Average GPA ranges from 1.81 to 1.94.
+
+No clear trend or consistent relationship appears between parental education and GPA.
+
+D. STUDY TIME
+
+From 0–4 hours to 15–20 hours per week:
+
+GPA increases from 1.69 to 2.11.\
+Failure rate decreases from 61.5% to 46.7%.\
+GPA difference: 0.42 points.
+
+The positive association between study time and GPA appears across all absence categories.
+
+E. EXTRACURRICULAR ACTIVITIES
+
+Average GPA:\
+With extracurricular activities: 2.02.\
+Without extracurricular activities: 1.84.\
+GPA difference: 0.18 points.
+
+Sports and music are associated with GPA increases of approximately 0.12–0.17 points.
+
+Volunteering shows almost no measurable difference:\
+With volunteering: 1.91.\
+Without volunteering: 1.90.
+
+F. RESOURCE GAP
+
+Among students who failed:
+
+Total failed students: 1,274.\
+Failed students without tutoring: 929 (73%).\
+Tutoring coverage among failed students: 27.1%.\
+Overall tutoring coverage: 30.1%.
+
+Failed students without tutoring by absence category:
+
+11–15 days: 141 students.\
+16–20 days: 266 students.\
+21–29 days: 501 students.
+
+G. GENDER, ETHNICITY, AND AGE
+
+Average GPA ranges:
+
+Gender: 1.89–1.92.\
+Ethnicity: 1.88–1.95.\
+Age: 1.89–1.93.
+
+The analysis shows no meaningful academic performance gaps across gender, ethnicity, or age groups.
+
+CONCLUSIONS
+
+1\. Absenteeism is the strongest factor associated with academic performance. Other factors include family support, study time, private tutoring, and extracurricular activities. Their effects are smaller.
+
+2\. The sharpest increase in failure rates occurs between 6–10 days of absence (4.8%) and 11–15 days (41.9%).
+
+3\. Private tutoring is distributed relatively equally rather than according to student needs. A total of 929 failing students receive no tutoring.
+
+4\. Private tutoring improves average GPA by approximately 0.2–0.3 points. Among students with 21–29 days of absence, average GPA remains as low as 1.09, even with tutoring.
+
+5\. Gender, ethnicity, age, and parental education show no meaningful relationship with differences in academic performance.
+
+RECOMMENDATIONS
+
+1\. Introduce early intervention after 8 days of absence.
+
+Send attendance warnings and contact families before students enter the 11–15-day absence category.
+
+2\. Prioritize private tutoring for students with 11–15 and 16–20 days of absence.
+
+These categories include 407 failing students without tutoring. Early academic support offers an opportunity to improve their performance.
+
+3\. Develop a dedicated attendance improvement and counseling program for students with 21–29 days of absence.
+
+This category includes 501 failing students without tutoring. Prioritize attendance intervention and academic guidance before providing additional tutoring.
+
+4\. Establish a family engagement program for students with None or Low family support.
+
+This group includes 701 students. Their failure rates range from 58% to 64%.
+
+5\. Introduce weekly study plans for students who study fewer than 10 hours per week.
+
+This group includes 1,238 students.
+
+6\. Encourage participation in sports and music activities.
+
+These activities show small positive associations with GPA and offer relatively low-cost opportunities for student engagement.
+
+7\. Avoid allocating educational resources based on gender, ethnicity, age, or parental education.
+
+The analysis shows no meaningful academic performance gaps across these groups.
+
+LIMITATIONS OF THE ANALYSIS
+
+1. The dataset is synthetically generated.
+2. The identified relationships represent correlations, not causation.
+3. Cost data is unavailable. Therefore, resource allocation in this analysis focuses on tutoring, family support, and extracurricular activities.
